@@ -148,6 +148,18 @@ Uniform sentence length is treated as the single most measurable detection signa
 
 ---
 
+### [NoSlop](https://noslop.pepmakers.com)
+
+100% local, rule-based AI slop linter for English and Russian. Available as a live web checker and [Chrome Extension](https://chromewebstore.google.com/detail/cabdmokjaflieeciekkdmlhmdpilpenk).
+
+> Flags exact LLM cliches, contrast patterns, robotic transitions, and low fact density without black-box percentage guesses.
+
+Use online at [noslop.pepmakers.com](https://noslop.pepmakers.com) (no sign-up, runs locally in browser) or install the [Chrome Extension](https://chromewebstore.google.com/detail/cabdmokjaflieeciekkdmlhmdpilpenk) (Manifest V3, `activeTab` only, zero tracking).
+
+Supports both English and Russian rule sets and highlights exact phrases with actionable edit tips rather than probabilistic AI scores.
+
+---
+
 ## Code and design
 
 ### [unslop](https://github.com/mshumer/unslop) (empirical profiler)
@@ -206,6 +218,7 @@ Meant to be copied into the repo and owned. Read the rules. Change them.
 | anti-slop (elithrar) | Prose | Surgical review, slop vs voice | False positive that flattens is worse than a leftover tell |
 | humanize (soundshuman) | Prose + CI | Skill + JSON rules + `sloplint` | Repo-wide score and CI gate, no LLM required |
 | anti-ai-slop-writing | Prose | Generation-time bans | Constraints before the draft, not after |
+| NoSlop | Prose (EN + RU) | 100% local rule-based linter | Exact phrase flags and edit tips, no black-box scores |
 | unslop (Shumer) | Text, visual, code | Empirical profiling | Measure the model's defaults, then suppress them |
 | impeccable | Frontend UI/UX | Design expertise injection | "Would a viewer identify this as AI-made?" |
 | anti-slop (Oxlint) | TypeScript / JS | Vendored lint rules | Reject type laundering at compile time |
