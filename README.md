@@ -148,6 +148,16 @@ Uniform sentence length is treated as the single most measurable detection signa
 
 ---
 
+### [ai-reply-phrases-on-x](https://github.com/inbusiness23/ai-reply-phrases-on-x)
+
+Phrases people call out as AI-written in X replies, ranked by how often they came up. CC BY 4.0.
+
+> 22 patterns counted from 1,336 public X posts collected in December 2026. The most common were praise openers, the "not X, Y" contrast, em dashes and staged openers.
+
+It covers short social replies, where AI text tends to be casual and the longer-prose rules miss it.
+
+---
+
 ## Code and design
 
 ### [unslop](https://github.com/mshumer/unslop) (empirical profiler)
